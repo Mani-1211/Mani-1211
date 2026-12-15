@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Mani Kandan
 
-<!--
-**Mani-1211/Mani-1211** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a full-stack developer building responsive websites and web apps. I work across the interface, backend, and database, and I'm exploring how AI agents and retrieval-augmented generation (RAG) can support real-world workflows.
 
-Here are some ideas to get you started:
+## Tech stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Area | Tools |
+| --- | --- |
+| Frontend | JavaScript, React, Next.js |
+| Backend | Python, Node.js, PHP |
+| Databases | MongoDB, MySQL |
+
+## How I work
+
+I use Claude Code to understand existing codebases, plan changes, build features, and debug issues. I review the changes and verify them through the app's normal workflows.
+
+## Selected projects
+
+- [Raga Designers](https://github.com/Mani-1211/raga-designers)
+- [Mahalakshmi Spices](https://github.com/Mani-1211/Mahalakshmispices.com)
